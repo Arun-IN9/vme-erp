@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795430741361,
+      "tag": "0000_lock_down_payroll_subcontractors_cost_ledger",
+      "breakpoints": true
+    }
+  ]
+}

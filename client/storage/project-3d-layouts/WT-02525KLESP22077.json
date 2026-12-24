@@ -1,0 +1,10524 @@
+{
+  "project_code": "PR-2401",
+  "project_name": "WT-025 25KL (ESP22077)",
+  "product_key": "tank",
+  "product_name": "Precast Water Tank",
+  "boxes": [
+    {
+      "group": "Tank",
+      "layer": "concrete",
+      "x": -100,
+      "y": -100,
+      "z": -150,
+      "w": 2200,
+      "d": 1700,
+      "h": 150
+    },
+    {
+      "group": "Tank",
+      "layer": "concrete",
+      "x": -100,
+      "y": -100,
+      "z": 0,
+      "w": 2200,
+      "d": 100,
+      "h": 2000
+    },
+    {
+      "group": "Tank",
+      "layer": "concrete",
+      "x": -100,
+      "y": 1500,
+      "z": 0,
+      "w": 2200,
+      "d": 100,
+      "h": 2000
+    },
+    {
+      "group": "Tank",
+      "layer": "concrete",
+      "x": -100,
+      "y": 0,
+      "z": 0,
+      "w": 100,
+      "d": 1500,
+      "h": 2000
+    },
+    {
+      "group": "Tank",
+      "layer": "concrete",
+      "x": 2000,
+      "y": 0,
+      "z": 0,
+      "w": 100,
+      "d": 1500,
+      "h": 2000
+    },
+    {
+      "group": "SS-02",
+      "layer": "concrete",
+      "x": -100,
+      "y": -100,
+      "z": 2000,
+      "w": 1200,
+      "d": 1700,
+      "h": 120
+    },
+    {
+      "group": "SS-02",
+      "layer": "concrete",
+      "x": 1700,
+      "y": -100,
+      "z": 2000,
+      "w": 400,
+      "d": 1700,
+      "h": 120
+    },
+    {
+      "group": "SS-02",
+      "layer": "concrete",
+      "x": 1100,
+      "y": -100,
+      "z": 2000,
+      "w": 600,
+      "d": 400,
+      "h": 120
+    },
+    {
+      "group": "SS-02",
+      "layer": "concrete",
+      "x": 1100,
+      "y": 900,
+      "z": 2000,
+      "w": 600,
+      "d": 700,
+      "h": 120
+    },
+    {
+      "group": "SS-01",
+      "layer": "concrete",
+      "x": 1100,
+      "y": 300,
+      "z": 2045,
+      "w": 600,
+      "d": 600,
+      "h": 75
+    },
+    {
+      "group": "Water",
+      "layer": "water",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 2000,
+      "d": 1500,
+      "h": 2000
+    }
+  ],
+  "rods": [
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          -20,
+          -75,
+          -120
+        ],
+        [
+          -20,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          38.285714285714285,
+          -75,
+          -120
+        ],
+        [
+          38.285714285714285,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          96.57142857142857,
+          -75,
+          -120
+        ],
+        [
+          96.57142857142857,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          154.85714285714286,
+          -75,
+          -120
+        ],
+        [
+          154.85714285714286,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          213.14285714285714,
+          -75,
+          -120
+        ],
+        [
+          213.14285714285714,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          271.42857142857144,
+          -75,
+          -120
+        ],
+        [
+          271.42857142857144,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          329.7142857142857,
+          -75,
+          -120
+        ],
+        [
+          329.7142857142857,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          388,
+          -75,
+          -120
+        ],
+        [
+          388,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          446.2857142857143,
+          -75,
+          -120
+        ],
+        [
+          446.2857142857143,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          504.57142857142856,
+          -75,
+          -120
+        ],
+        [
+          504.57142857142856,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          562.8571428571429,
+          -75,
+          -120
+        ],
+        [
+          562.8571428571429,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          621.1428571428571,
+          -75,
+          -120
+        ],
+        [
+          621.1428571428571,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          679.4285714285714,
+          -75,
+          -120
+        ],
+        [
+          679.4285714285714,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          737.7142857142857,
+          -75,
+          -120
+        ],
+        [
+          737.7142857142857,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          796,
+          -75,
+          -120
+        ],
+        [
+          796,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          854.2857142857142,
+          -75,
+          -120
+        ],
+        [
+          854.2857142857142,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          912.5714285714286,
+          -75,
+          -120
+        ],
+        [
+          912.5714285714286,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          970.8571428571429,
+          -75,
+          -120
+        ],
+        [
+          970.8571428571429,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1029.142857142857,
+          -75,
+          -120
+        ],
+        [
+          1029.142857142857,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1087.4285714285713,
+          -75,
+          -120
+        ],
+        [
+          1087.4285714285713,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1145.7142857142858,
+          -75,
+          -120
+        ],
+        [
+          1145.7142857142858,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1204,
+          -75,
+          -120
+        ],
+        [
+          1204,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1262.2857142857142,
+          -75,
+          -120
+        ],
+        [
+          1262.2857142857142,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1320.5714285714284,
+          -75,
+          -120
+        ],
+        [
+          1320.5714285714284,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1378.857142857143,
+          -75,
+          -120
+        ],
+        [
+          1378.857142857143,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1437.142857142857,
+          -75,
+          -120
+        ],
+        [
+          1437.142857142857,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1495.4285714285713,
+          -75,
+          -120
+        ],
+        [
+          1495.4285714285713,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1553.7142857142858,
+          -75,
+          -120
+        ],
+        [
+          1553.7142857142858,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1612,
+          -75,
+          -120
+        ],
+        [
+          1612,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1670.2857142857142,
+          -75,
+          -120
+        ],
+        [
+          1670.2857142857142,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1728.5714285714284,
+          -75,
+          -120
+        ],
+        [
+          1728.5714285714284,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1786.857142857143,
+          -75,
+          -120
+        ],
+        [
+          1786.857142857143,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1845.142857142857,
+          -75,
+          -120
+        ],
+        [
+          1845.142857142857,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1903.4285714285713,
+          -75,
+          -120
+        ],
+        [
+          1903.4285714285713,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          1961.7142857142858,
+          -75,
+          -120
+        ],
+        [
+          1961.7142857142858,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T1",
+      "desc": "8mm Straight Bottom Bar (1850mm)",
+      "pts": [
+        [
+          2020,
+          -75,
+          -120
+        ],
+        [
+          2020,
+          1775,
+          -120
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          -20,
+          -110
+        ],
+        [
+          2275,
+          -20,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          41.6,
+          -110
+        ],
+        [
+          2275,
+          41.6,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          103.2,
+          -110
+        ],
+        [
+          2275,
+          103.2,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          164.8,
+          -110
+        ],
+        [
+          2275,
+          164.8,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          226.4,
+          -110
+        ],
+        [
+          2275,
+          226.4,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          288,
+          -110
+        ],
+        [
+          2275,
+          288,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          349.6,
+          -110
+        ],
+        [
+          2275,
+          349.6,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          411.2,
+          -110
+        ],
+        [
+          2275,
+          411.2,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          472.8,
+          -110
+        ],
+        [
+          2275,
+          472.8,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          534.4,
+          -110
+        ],
+        [
+          2275,
+          534.4,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          596,
+          -110
+        ],
+        [
+          2275,
+          596,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          657.6,
+          -110
+        ],
+        [
+          2275,
+          657.6,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          719.2,
+          -110
+        ],
+        [
+          2275,
+          719.2,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          780.8000000000001,
+          -110
+        ],
+        [
+          2275,
+          780.8000000000001,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          842.4,
+          -110
+        ],
+        [
+          2275,
+          842.4,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          904,
+          -110
+        ],
+        [
+          2275,
+          904,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          965.6,
+          -110
+        ],
+        [
+          2275,
+          965.6,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1027.2,
+          -110
+        ],
+        [
+          2275,
+          1027.2,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1088.8,
+          -110
+        ],
+        [
+          2275,
+          1088.8,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1150.4,
+          -110
+        ],
+        [
+          2275,
+          1150.4,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1212,
+          -110
+        ],
+        [
+          2275,
+          1212,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1273.6000000000001,
+          -110
+        ],
+        [
+          2275,
+          1273.6000000000001,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1335.2,
+          -110
+        ],
+        [
+          2275,
+          1335.2,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1396.8,
+          -110
+        ],
+        [
+          2275,
+          1396.8,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1458.4,
+          -110
+        ],
+        [
+          2275,
+          1458.4,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T2",
+      "desc": "8mm Straight Bottom Bar (2350mm)",
+      "pts": [
+        [
+          -75,
+          1520,
+          -110
+        ],
+        [
+          2275,
+          1520,
+          -110
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          60
+        ],
+        [
+          2075,
+          -75,
+          60
+        ],
+        [
+          2075,
+          1575,
+          60
+        ],
+        [
+          -75,
+          1575,
+          60
+        ],
+        [
+          -75,
+          -75,
+          60
+        ],
+        [
+          -75,
+          725,
+          60
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          216.66666666666666
+        ],
+        [
+          2075,
+          -75,
+          216.66666666666666
+        ],
+        [
+          2075,
+          1575,
+          216.66666666666666
+        ],
+        [
+          -75,
+          1575,
+          216.66666666666666
+        ],
+        [
+          -75,
+          -75,
+          216.66666666666666
+        ],
+        [
+          -75,
+          725,
+          216.66666666666666
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          373.3333333333333
+        ],
+        [
+          2075,
+          -75,
+          373.3333333333333
+        ],
+        [
+          2075,
+          1575,
+          373.3333333333333
+        ],
+        [
+          -75,
+          1575,
+          373.3333333333333
+        ],
+        [
+          -75,
+          -75,
+          373.3333333333333
+        ],
+        [
+          -75,
+          725,
+          373.3333333333333
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          530
+        ],
+        [
+          2075,
+          -75,
+          530
+        ],
+        [
+          2075,
+          1575,
+          530
+        ],
+        [
+          -75,
+          1575,
+          530
+        ],
+        [
+          -75,
+          -75,
+          530
+        ],
+        [
+          -75,
+          725,
+          530
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          686.6666666666666
+        ],
+        [
+          2075,
+          -75,
+          686.6666666666666
+        ],
+        [
+          2075,
+          1575,
+          686.6666666666666
+        ],
+        [
+          -75,
+          1575,
+          686.6666666666666
+        ],
+        [
+          -75,
+          -75,
+          686.6666666666666
+        ],
+        [
+          -75,
+          725,
+          686.6666666666666
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          843.3333333333333
+        ],
+        [
+          2075,
+          -75,
+          843.3333333333333
+        ],
+        [
+          2075,
+          1575,
+          843.3333333333333
+        ],
+        [
+          -75,
+          1575,
+          843.3333333333333
+        ],
+        [
+          -75,
+          -75,
+          843.3333333333333
+        ],
+        [
+          -75,
+          725,
+          843.3333333333333
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1000
+        ],
+        [
+          2075,
+          -75,
+          1000
+        ],
+        [
+          2075,
+          1575,
+          1000
+        ],
+        [
+          -75,
+          1575,
+          1000
+        ],
+        [
+          -75,
+          -75,
+          1000
+        ],
+        [
+          -75,
+          725,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1156.6666666666665
+        ],
+        [
+          2075,
+          -75,
+          1156.6666666666665
+        ],
+        [
+          2075,
+          1575,
+          1156.6666666666665
+        ],
+        [
+          -75,
+          1575,
+          1156.6666666666665
+        ],
+        [
+          -75,
+          -75,
+          1156.6666666666665
+        ],
+        [
+          -75,
+          725,
+          1156.6666666666665
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1313.3333333333333
+        ],
+        [
+          2075,
+          -75,
+          1313.3333333333333
+        ],
+        [
+          2075,
+          1575,
+          1313.3333333333333
+        ],
+        [
+          -75,
+          1575,
+          1313.3333333333333
+        ],
+        [
+          -75,
+          -75,
+          1313.3333333333333
+        ],
+        [
+          -75,
+          725,
+          1313.3333333333333
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1470
+        ],
+        [
+          2075,
+          -75,
+          1470
+        ],
+        [
+          2075,
+          1575,
+          1470
+        ],
+        [
+          -75,
+          1575,
+          1470
+        ],
+        [
+          -75,
+          -75,
+          1470
+        ],
+        [
+          -75,
+          725,
+          1470
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1626.6666666666665
+        ],
+        [
+          2075,
+          -75,
+          1626.6666666666665
+        ],
+        [
+          2075,
+          1575,
+          1626.6666666666665
+        ],
+        [
+          -75,
+          1575,
+          1626.6666666666665
+        ],
+        [
+          -75,
+          -75,
+          1626.6666666666665
+        ],
+        [
+          -75,
+          725,
+          1626.6666666666665
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1783.3333333333333
+        ],
+        [
+          2075,
+          -75,
+          1783.3333333333333
+        ],
+        [
+          2075,
+          1575,
+          1783.3333333333333
+        ],
+        [
+          -75,
+          1575,
+          1783.3333333333333
+        ],
+        [
+          -75,
+          -75,
+          1783.3333333333333
+        ],
+        [
+          -75,
+          725,
+          1783.3333333333333
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "Links",
+      "shape": "Rectangle 2100x1600 + lap",
+      "mark": "T3",
+      "desc": "8mm Wall Perimeter Ring Tie (8200mm)",
+      "pts": [
+        [
+          -75,
+          -75,
+          1940
+        ],
+        [
+          2075,
+          -75,
+          1940
+        ],
+        [
+          2075,
+          1575,
+          1940
+        ],
+        [
+          -75,
+          1575,
+          1940
+        ],
+        [
+          -75,
+          -75,
+          1940
+        ],
+        [
+          -75,
+          725,
+          1940
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          0,
+          300,
+          -120
+        ],
+        [
+          0,
+          30,
+          -120
+        ],
+        [
+          0,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          0,
+          1200,
+          -120
+        ],
+        [
+          0,
+          1470,
+          -120
+        ],
+        [
+          0,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          133.33333333333334,
+          300,
+          -120
+        ],
+        [
+          133.33333333333334,
+          30,
+          -120
+        ],
+        [
+          133.33333333333334,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          133.33333333333334,
+          1200,
+          -120
+        ],
+        [
+          133.33333333333334,
+          1470,
+          -120
+        ],
+        [
+          133.33333333333334,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          266.6666666666667,
+          300,
+          -120
+        ],
+        [
+          266.6666666666667,
+          30,
+          -120
+        ],
+        [
+          266.6666666666667,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          266.6666666666667,
+          1200,
+          -120
+        ],
+        [
+          266.6666666666667,
+          1470,
+          -120
+        ],
+        [
+          266.6666666666667,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          400,
+          300,
+          -120
+        ],
+        [
+          400,
+          30,
+          -120
+        ],
+        [
+          400,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          400,
+          1200,
+          -120
+        ],
+        [
+          400,
+          1470,
+          -120
+        ],
+        [
+          400,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          533.3333333333334,
+          300,
+          -120
+        ],
+        [
+          533.3333333333334,
+          30,
+          -120
+        ],
+        [
+          533.3333333333334,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          533.3333333333334,
+          1200,
+          -120
+        ],
+        [
+          533.3333333333334,
+          1470,
+          -120
+        ],
+        [
+          533.3333333333334,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          666.6666666666667,
+          300,
+          -120
+        ],
+        [
+          666.6666666666667,
+          30,
+          -120
+        ],
+        [
+          666.6666666666667,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          666.6666666666667,
+          1200,
+          -120
+        ],
+        [
+          666.6666666666667,
+          1470,
+          -120
+        ],
+        [
+          666.6666666666667,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          800,
+          300,
+          -120
+        ],
+        [
+          800,
+          30,
+          -120
+        ],
+        [
+          800,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          800,
+          1200,
+          -120
+        ],
+        [
+          800,
+          1470,
+          -120
+        ],
+        [
+          800,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          933.3333333333334,
+          300,
+          -120
+        ],
+        [
+          933.3333333333334,
+          30,
+          -120
+        ],
+        [
+          933.3333333333334,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          933.3333333333334,
+          1200,
+          -120
+        ],
+        [
+          933.3333333333334,
+          1470,
+          -120
+        ],
+        [
+          933.3333333333334,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1066.6666666666667,
+          300,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          30,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1066.6666666666667,
+          1200,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          1470,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1200,
+          300,
+          -120
+        ],
+        [
+          1200,
+          30,
+          -120
+        ],
+        [
+          1200,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1200,
+          1200,
+          -120
+        ],
+        [
+          1200,
+          1470,
+          -120
+        ],
+        [
+          1200,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1333.3333333333335,
+          300,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          30,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1333.3333333333335,
+          1200,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          1470,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1466.6666666666667,
+          300,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          30,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1466.6666666666667,
+          1200,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          1470,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1600,
+          300,
+          -120
+        ],
+        [
+          1600,
+          30,
+          -120
+        ],
+        [
+          1600,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1600,
+          1200,
+          -120
+        ],
+        [
+          1600,
+          1470,
+          -120
+        ],
+        [
+          1600,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1733.3333333333335,
+          300,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          30,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1733.3333333333335,
+          1200,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          1470,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1866.6666666666667,
+          300,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          30,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1866.6666666666667,
+          1200,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          1470,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          2000.0000000000002,
+          300,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          30,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          30,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          2000.0000000000002,
+          1200,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          1470,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          1470,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          187.5,
+          -120
+        ],
+        [
+          30,
+          187.5,
+          -120
+        ],
+        [
+          30,
+          187.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          187.5,
+          -120
+        ],
+        [
+          1970,
+          187.5,
+          -120
+        ],
+        [
+          1970,
+          187.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          375,
+          -120
+        ],
+        [
+          30,
+          375,
+          -120
+        ],
+        [
+          30,
+          375,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          375,
+          -120
+        ],
+        [
+          1970,
+          375,
+          -120
+        ],
+        [
+          1970,
+          375,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          562.5,
+          -120
+        ],
+        [
+          30,
+          562.5,
+          -120
+        ],
+        [
+          30,
+          562.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          562.5,
+          -120
+        ],
+        [
+          1970,
+          562.5,
+          -120
+        ],
+        [
+          1970,
+          562.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          750,
+          -120
+        ],
+        [
+          30,
+          750,
+          -120
+        ],
+        [
+          30,
+          750,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          750,
+          -120
+        ],
+        [
+          1970,
+          750,
+          -120
+        ],
+        [
+          1970,
+          750,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          937.5,
+          -120
+        ],
+        [
+          30,
+          937.5,
+          -120
+        ],
+        [
+          30,
+          937.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          937.5,
+          -120
+        ],
+        [
+          1970,
+          937.5,
+          -120
+        ],
+        [
+          1970,
+          937.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          1125,
+          -120
+        ],
+        [
+          30,
+          1125,
+          -120
+        ],
+        [
+          30,
+          1125,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          1125,
+          -120
+        ],
+        [
+          1970,
+          1125,
+          -120
+        ],
+        [
+          1970,
+          1125,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          300,
+          1312.5,
+          -120
+        ],
+        [
+          30,
+          1312.5,
+          -120
+        ],
+        [
+          30,
+          1312.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T4",
+      "desc": "8mm L-Bar 1000+300 Inner Starter",
+      "pts": [
+        [
+          1700,
+          1312.5,
+          -120
+        ],
+        [
+          1970,
+          1312.5,
+          -120
+        ],
+        [
+          1970,
+          1312.5,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          0,
+          400,
+          -120
+        ],
+        [
+          0,
+          -75,
+          -120
+        ],
+        [
+          0,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          0,
+          1100,
+          -120
+        ],
+        [
+          0,
+          1575,
+          -120
+        ],
+        [
+          0,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          133.33333333333334,
+          400,
+          -120
+        ],
+        [
+          133.33333333333334,
+          -75,
+          -120
+        ],
+        [
+          133.33333333333334,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          133.33333333333334,
+          1100,
+          -120
+        ],
+        [
+          133.33333333333334,
+          1575,
+          -120
+        ],
+        [
+          133.33333333333334,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          266.6666666666667,
+          400,
+          -120
+        ],
+        [
+          266.6666666666667,
+          -75,
+          -120
+        ],
+        [
+          266.6666666666667,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          266.6666666666667,
+          1100,
+          -120
+        ],
+        [
+          266.6666666666667,
+          1575,
+          -120
+        ],
+        [
+          266.6666666666667,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          400,
+          -120
+        ],
+        [
+          400,
+          -75,
+          -120
+        ],
+        [
+          400,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          1100,
+          -120
+        ],
+        [
+          400,
+          1575,
+          -120
+        ],
+        [
+          400,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          533.3333333333334,
+          400,
+          -120
+        ],
+        [
+          533.3333333333334,
+          -75,
+          -120
+        ],
+        [
+          533.3333333333334,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          533.3333333333334,
+          1100,
+          -120
+        ],
+        [
+          533.3333333333334,
+          1575,
+          -120
+        ],
+        [
+          533.3333333333334,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          666.6666666666667,
+          400,
+          -120
+        ],
+        [
+          666.6666666666667,
+          -75,
+          -120
+        ],
+        [
+          666.6666666666667,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          666.6666666666667,
+          1100,
+          -120
+        ],
+        [
+          666.6666666666667,
+          1575,
+          -120
+        ],
+        [
+          666.6666666666667,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          800,
+          400,
+          -120
+        ],
+        [
+          800,
+          -75,
+          -120
+        ],
+        [
+          800,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          800,
+          1100,
+          -120
+        ],
+        [
+          800,
+          1575,
+          -120
+        ],
+        [
+          800,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          933.3333333333334,
+          400,
+          -120
+        ],
+        [
+          933.3333333333334,
+          -75,
+          -120
+        ],
+        [
+          933.3333333333334,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          933.3333333333334,
+          1100,
+          -120
+        ],
+        [
+          933.3333333333334,
+          1575,
+          -120
+        ],
+        [
+          933.3333333333334,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1066.6666666666667,
+          400,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          -75,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1066.6666666666667,
+          1100,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          1575,
+          -120
+        ],
+        [
+          1066.6666666666667,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1200,
+          400,
+          -120
+        ],
+        [
+          1200,
+          -75,
+          -120
+        ],
+        [
+          1200,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1200,
+          1100,
+          -120
+        ],
+        [
+          1200,
+          1575,
+          -120
+        ],
+        [
+          1200,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1333.3333333333335,
+          400,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          -75,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1333.3333333333335,
+          1100,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          1575,
+          -120
+        ],
+        [
+          1333.3333333333335,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1466.6666666666667,
+          400,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          -75,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1466.6666666666667,
+          1100,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          1575,
+          -120
+        ],
+        [
+          1466.6666666666667,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          400,
+          -120
+        ],
+        [
+          1600,
+          -75,
+          -120
+        ],
+        [
+          1600,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          1100,
+          -120
+        ],
+        [
+          1600,
+          1575,
+          -120
+        ],
+        [
+          1600,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1733.3333333333335,
+          400,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          -75,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1733.3333333333335,
+          1100,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          1575,
+          -120
+        ],
+        [
+          1733.3333333333335,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1866.6666666666667,
+          400,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          -75,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1866.6666666666667,
+          1100,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          1575,
+          -120
+        ],
+        [
+          1866.6666666666667,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          2000.0000000000002,
+          400,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          -75,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          -75,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          2000.0000000000002,
+          1100,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          1575,
+          -120
+        ],
+        [
+          2000.0000000000002,
+          1575,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          187.5,
+          -120
+        ],
+        [
+          -75,
+          187.5,
+          -120
+        ],
+        [
+          -75,
+          187.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          187.5,
+          -120
+        ],
+        [
+          2075,
+          187.5,
+          -120
+        ],
+        [
+          2075,
+          187.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          375,
+          -120
+        ],
+        [
+          -75,
+          375,
+          -120
+        ],
+        [
+          -75,
+          375,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          375,
+          -120
+        ],
+        [
+          2075,
+          375,
+          -120
+        ],
+        [
+          2075,
+          375,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          562.5,
+          -120
+        ],
+        [
+          -75,
+          562.5,
+          -120
+        ],
+        [
+          -75,
+          562.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          562.5,
+          -120
+        ],
+        [
+          2075,
+          562.5,
+          -120
+        ],
+        [
+          2075,
+          562.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          750,
+          -120
+        ],
+        [
+          -75,
+          750,
+          -120
+        ],
+        [
+          -75,
+          750,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          750,
+          -120
+        ],
+        [
+          2075,
+          750,
+          -120
+        ],
+        [
+          2075,
+          750,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          937.5,
+          -120
+        ],
+        [
+          -75,
+          937.5,
+          -120
+        ],
+        [
+          -75,
+          937.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          937.5,
+          -120
+        ],
+        [
+          2075,
+          937.5,
+          -120
+        ],
+        [
+          2075,
+          937.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          1125,
+          -120
+        ],
+        [
+          -75,
+          1125,
+          -120
+        ],
+        [
+          -75,
+          1125,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          1125,
+          -120
+        ],
+        [
+          2075,
+          1125,
+          -120
+        ],
+        [
+          2075,
+          1125,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          400,
+          1312.5,
+          -120
+        ],
+        [
+          -75,
+          1312.5,
+          -120
+        ],
+        [
+          -75,
+          1312.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 8,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T5",
+      "desc": "8mm L-Bar 2050+400 Outer Full Height Starter",
+      "pts": [
+        [
+          1600,
+          1312.5,
+          -120
+        ],
+        [
+          2075,
+          1312.5,
+          -120
+        ],
+        [
+          2075,
+          1312.5,
+          1970
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T6",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          -70,
+          -50,
+          1960
+        ],
+        [
+          -70,
+          1550,
+          1960
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T6",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          2070,
+          -50,
+          1960
+        ],
+        [
+          2070,
+          1550,
+          1960
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T6",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          -70,
+          -50,
+          1930
+        ],
+        [
+          -70,
+          1550,
+          1930
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T6",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          2070,
+          -50,
+          1930
+        ],
+        [
+          2070,
+          1550,
+          1930
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T7",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          -50,
+          -70,
+          1960
+        ],
+        [
+          2050,
+          -70,
+          1960
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T7",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          -50,
+          1570,
+          1960
+        ],
+        [
+          2050,
+          1570,
+          1960
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T7",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          -50,
+          -70,
+          1930
+        ],
+        [
+          2050,
+          -70,
+          1930
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T7",
+      "desc": "10mm Straight Top Stiffener",
+      "pts": [
+        [
+          -50,
+          1570,
+          1930
+        ],
+        [
+          2050,
+          1570,
+          1930
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          0,
+          -85,
+          1680
+        ],
+        [
+          0,
+          -85,
+          1980
+        ],
+        [
+          0,
+          -15,
+          1980
+        ],
+        [
+          0,
+          -15,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          333.3333333333333,
+          -85,
+          1680
+        ],
+        [
+          333.3333333333333,
+          -85,
+          1980
+        ],
+        [
+          333.3333333333333,
+          -15,
+          1980
+        ],
+        [
+          333.3333333333333,
+          -15,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          666.6666666666666,
+          -85,
+          1680
+        ],
+        [
+          666.6666666666666,
+          -85,
+          1980
+        ],
+        [
+          666.6666666666666,
+          -15,
+          1980
+        ],
+        [
+          666.6666666666666,
+          -15,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          1000,
+          -85,
+          1680
+        ],
+        [
+          1000,
+          -85,
+          1980
+        ],
+        [
+          1000,
+          -15,
+          1980
+        ],
+        [
+          1000,
+          -15,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          1333.3333333333333,
+          -85,
+          1680
+        ],
+        [
+          1333.3333333333333,
+          -85,
+          1980
+        ],
+        [
+          1333.3333333333333,
+          -15,
+          1980
+        ],
+        [
+          1333.3333333333333,
+          -15,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          1666.6666666666665,
+          -85,
+          1680
+        ],
+        [
+          1666.6666666666665,
+          -85,
+          1980
+        ],
+        [
+          1666.6666666666665,
+          -15,
+          1980
+        ],
+        [
+          1666.6666666666665,
+          -15,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          2015,
+          0,
+          1680
+        ],
+        [
+          2015,
+          0,
+          1980
+        ],
+        [
+          2085,
+          0,
+          1980
+        ],
+        [
+          2085,
+          0,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          2015,
+          333.33333333333303,
+          1680
+        ],
+        [
+          2015,
+          333.33333333333303,
+          1980
+        ],
+        [
+          2085,
+          333.33333333333303,
+          1980
+        ],
+        [
+          2085,
+          333.33333333333303,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          2015,
+          666.6666666666665,
+          1680
+        ],
+        [
+          2015,
+          666.6666666666665,
+          1980
+        ],
+        [
+          2085,
+          666.6666666666665,
+          1980
+        ],
+        [
+          2085,
+          666.6666666666665,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          2015,
+          1000,
+          1680
+        ],
+        [
+          2015,
+          1000,
+          1980
+        ],
+        [
+          2085,
+          1000,
+          1980
+        ],
+        [
+          2085,
+          1000,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          2015,
+          1333.333333333333,
+          1680
+        ],
+        [
+          2015,
+          1333.333333333333,
+          1980
+        ],
+        [
+          2085,
+          1333.333333333333,
+          1980
+        ],
+        [
+          2085,
+          1333.333333333333,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          1833.3333333333335,
+          1515,
+          1680
+        ],
+        [
+          1833.3333333333335,
+          1515,
+          1980
+        ],
+        [
+          1833.3333333333335,
+          1585,
+          1980
+        ],
+        [
+          1833.3333333333335,
+          1585,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          1500,
+          1515,
+          1680
+        ],
+        [
+          1500,
+          1515,
+          1980
+        ],
+        [
+          1500,
+          1585,
+          1980
+        ],
+        [
+          1500,
+          1585,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          1166.666666666667,
+          1515,
+          1680
+        ],
+        [
+          1166.666666666667,
+          1515,
+          1980
+        ],
+        [
+          1166.666666666667,
+          1585,
+          1980
+        ],
+        [
+          1166.666666666667,
+          1585,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          833.3333333333339,
+          1515,
+          1680
+        ],
+        [
+          833.3333333333339,
+          1515,
+          1980
+        ],
+        [
+          833.3333333333339,
+          1585,
+          1980
+        ],
+        [
+          833.3333333333339,
+          1585,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          500,
+          1515,
+          1680
+        ],
+        [
+          500,
+          1515,
+          1980
+        ],
+        [
+          500,
+          1585,
+          1980
+        ],
+        [
+          500,
+          1585,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          166.66666666666697,
+          1515,
+          1680
+        ],
+        [
+          166.66666666666697,
+          1515,
+          1980
+        ],
+        [
+          166.66666666666697,
+          1585,
+          1980
+        ],
+        [
+          166.66666666666697,
+          1585,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          -85,
+          1333.333333333334,
+          1680
+        ],
+        [
+          -85,
+          1333.333333333334,
+          1980
+        ],
+        [
+          -15,
+          1333.333333333334,
+          1980
+        ],
+        [
+          -15,
+          1333.333333333334,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          -85,
+          1000,
+          1680
+        ],
+        [
+          -85,
+          1000,
+          1980
+        ],
+        [
+          -15,
+          1000,
+          1980
+        ],
+        [
+          -15,
+          1000,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          -85,
+          666.666666666667,
+          1680
+        ],
+        [
+          -85,
+          666.666666666667,
+          1980
+        ],
+        [
+          -15,
+          666.666666666667,
+          1980
+        ],
+        [
+          -15,
+          666.666666666667,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 10,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "T8",
+      "desc": "10mm Top Rim U-Bar",
+      "pts": [
+        [
+          -85,
+          333.33333333333394,
+          1680
+        ],
+        [
+          -85,
+          333.33333333333394,
+          1980
+        ],
+        [
+          -15,
+          333.33333333333394,
+          1980
+        ],
+        [
+          -15,
+          333.33333333333394,
+          1670
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T9",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          -70,
+          -50,
+          40
+        ],
+        [
+          -70,
+          1550,
+          40
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T9",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          2070,
+          -50,
+          40
+        ],
+        [
+          2070,
+          1550,
+          40
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T9",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          -70,
+          -50,
+          1000
+        ],
+        [
+          -70,
+          1550,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T9",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          2070,
+          -50,
+          1000
+        ],
+        [
+          2070,
+          1550,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T10",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          -50,
+          -70,
+          40
+        ],
+        [
+          2050,
+          -70,
+          40
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T10",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          -50,
+          1570,
+          40
+        ],
+        [
+          2050,
+          1570,
+          40
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T10",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          -50,
+          -70,
+          1000
+        ],
+        [
+          2050,
+          -70,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "T10",
+      "desc": "12mm Straight Corner Stiffener",
+      "pts": [
+        [
+          -50,
+          1570,
+          1000
+        ],
+        [
+          2050,
+          1570,
+          1000
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          225,
+          -75,
+          100
+        ],
+        [
+          -75,
+          -75,
+          100
+        ],
+        [
+          -75,
+          1125,
+          100
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          1775,
+          -75,
+          350
+        ],
+        [
+          2075,
+          -75,
+          350
+        ],
+        [
+          2075,
+          1125,
+          350
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          1775,
+          1575,
+          600
+        ],
+        [
+          2075,
+          1575,
+          600
+        ],
+        [
+          2075,
+          375,
+          600
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          225,
+          1575,
+          850
+        ],
+        [
+          -75,
+          1575,
+          850
+        ],
+        [
+          -75,
+          375,
+          850
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          225,
+          -75,
+          1100
+        ],
+        [
+          -75,
+          -75,
+          1100
+        ],
+        [
+          -75,
+          1125,
+          1100
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          1775,
+          -75,
+          1350
+        ],
+        [
+          2075,
+          -75,
+          1350
+        ],
+        [
+          2075,
+          1125,
+          1350
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "L-bars / Dowels",
+      "shape": "M_17A",
+      "mark": "T11",
+      "desc": "12mm Wall Corner Splice L-Bar",
+      "pts": [
+        [
+          1775,
+          1575,
+          1600
+        ],
+        [
+          2075,
+          1575,
+          1600
+        ],
+        [
+          2075,
+          375,
+          1600
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Lifting bars",
+      "shape": "Shape 12",
+      "mark": "T12",
+      "desc": "12mm Kinked Lifting Loop (2000mm)",
+      "pts": [
+        [
+          -50,
+          -50,
+          1100
+        ],
+        [
+          -50,
+          -50,
+          2080
+        ],
+        [
+          -10,
+          -10,
+          2080
+        ],
+        [
+          -10,
+          -10,
+          1100
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Lifting bars",
+      "shape": "Shape 12",
+      "mark": "T12",
+      "desc": "12mm Kinked Lifting Loop (2000mm)",
+      "pts": [
+        [
+          2050,
+          -50,
+          1100
+        ],
+        [
+          2050,
+          -50,
+          2080
+        ],
+        [
+          2090,
+          -10,
+          2080
+        ],
+        [
+          2090,
+          -10,
+          1100
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Lifting bars",
+      "shape": "Shape 12",
+      "mark": "T12",
+      "desc": "12mm Kinked Lifting Loop (2000mm)",
+      "pts": [
+        [
+          2050,
+          1550,
+          1100
+        ],
+        [
+          2050,
+          1550,
+          2080
+        ],
+        [
+          2090,
+          1590,
+          2080
+        ],
+        [
+          2090,
+          1590,
+          1100
+        ]
+      ]
+    },
+    {
+      "group": "Tank",
+      "dia": 12,
+      "set": "Lifting bars",
+      "shape": "Shape 12",
+      "mark": "T12",
+      "desc": "12mm Kinked Lifting Loop (2000mm)",
+      "pts": [
+        [
+          -50,
+          1550,
+          1100
+        ],
+        [
+          -50,
+          1550,
+          2080
+        ],
+        [
+          -10,
+          1590,
+          2080
+        ],
+        [
+          -10,
+          1590,
+          1100
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          -50,
+          -75,
+          2025
+        ],
+        [
+          -50,
+          -75,
+          2095
+        ],
+        [
+          -50,
+          1575,
+          2095
+        ],
+        [
+          -50,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          50,
+          -75,
+          2025
+        ],
+        [
+          50,
+          -75,
+          2095
+        ],
+        [
+          50,
+          1575,
+          2095
+        ],
+        [
+          50,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          150,
+          -75,
+          2025
+        ],
+        [
+          150,
+          -75,
+          2095
+        ],
+        [
+          150,
+          1575,
+          2095
+        ],
+        [
+          150,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          250,
+          -75,
+          2025
+        ],
+        [
+          250,
+          -75,
+          2095
+        ],
+        [
+          250,
+          1575,
+          2095
+        ],
+        [
+          250,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          350,
+          -75,
+          2025
+        ],
+        [
+          350,
+          -75,
+          2095
+        ],
+        [
+          350,
+          1575,
+          2095
+        ],
+        [
+          350,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          450,
+          -75,
+          2025
+        ],
+        [
+          450,
+          -75,
+          2095
+        ],
+        [
+          450,
+          1575,
+          2095
+        ],
+        [
+          450,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          550,
+          -75,
+          2025
+        ],
+        [
+          550,
+          -75,
+          2095
+        ],
+        [
+          550,
+          1575,
+          2095
+        ],
+        [
+          550,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          650,
+          -75,
+          2025
+        ],
+        [
+          650,
+          -75,
+          2095
+        ],
+        [
+          650,
+          1575,
+          2095
+        ],
+        [
+          650,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          750,
+          -75,
+          2025
+        ],
+        [
+          750,
+          -75,
+          2095
+        ],
+        [
+          750,
+          1575,
+          2095
+        ],
+        [
+          750,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          850,
+          -75,
+          2025
+        ],
+        [
+          850,
+          -75,
+          2095
+        ],
+        [
+          850,
+          1575,
+          2095
+        ],
+        [
+          850,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          950,
+          -75,
+          2025
+        ],
+        [
+          950,
+          -75,
+          2095
+        ],
+        [
+          950,
+          1575,
+          2095
+        ],
+        [
+          950,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1050,
+          -75,
+          2025
+        ],
+        [
+          1050,
+          -75,
+          2095
+        ],
+        [
+          1050,
+          1575,
+          2095
+        ],
+        [
+          1050,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1150,
+          -75,
+          2025
+        ],
+        [
+          1150,
+          -75,
+          2095
+        ],
+        [
+          1150,
+          1575,
+          2095
+        ],
+        [
+          1150,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1250,
+          -75,
+          2025
+        ],
+        [
+          1250,
+          -75,
+          2095
+        ],
+        [
+          1250,
+          1575,
+          2095
+        ],
+        [
+          1250,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1350,
+          -75,
+          2025
+        ],
+        [
+          1350,
+          -75,
+          2095
+        ],
+        [
+          1350,
+          1575,
+          2095
+        ],
+        [
+          1350,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1450,
+          -75,
+          2025
+        ],
+        [
+          1450,
+          -75,
+          2095
+        ],
+        [
+          1450,
+          1575,
+          2095
+        ],
+        [
+          1450,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1550,
+          -75,
+          2025
+        ],
+        [
+          1550,
+          -75,
+          2095
+        ],
+        [
+          1550,
+          1575,
+          2095
+        ],
+        [
+          1550,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1650,
+          -75,
+          2025
+        ],
+        [
+          1650,
+          -75,
+          2095
+        ],
+        [
+          1650,
+          1575,
+          2095
+        ],
+        [
+          1650,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1750,
+          -75,
+          2025
+        ],
+        [
+          1750,
+          -75,
+          2095
+        ],
+        [
+          1750,
+          1575,
+          2095
+        ],
+        [
+          1750,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1850,
+          -75,
+          2025
+        ],
+        [
+          1850,
+          -75,
+          2095
+        ],
+        [
+          1850,
+          1575,
+          2095
+        ],
+        [
+          1850,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          1950,
+          -75,
+          2025
+        ],
+        [
+          1950,
+          -75,
+          2095
+        ],
+        [
+          1950,
+          1575,
+          2095
+        ],
+        [
+          1950,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS1",
+      "desc": "12mm Hooked Main Slab Bar (1750mm)",
+      "pts": [
+        [
+          2050,
+          -75,
+          2025
+        ],
+        [
+          2050,
+          -75,
+          2095
+        ],
+        [
+          2050,
+          1575,
+          2095
+        ],
+        [
+          2050,
+          1575,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          -50,
+          2025
+        ],
+        [
+          -75,
+          -50,
+          2083
+        ],
+        [
+          2075,
+          -50,
+          2083
+        ],
+        [
+          2075,
+          -50,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          56.66666666666667,
+          2025
+        ],
+        [
+          -75,
+          56.66666666666667,
+          2083
+        ],
+        [
+          2075,
+          56.66666666666667,
+          2083
+        ],
+        [
+          2075,
+          56.66666666666667,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          163.33333333333334,
+          2025
+        ],
+        [
+          -75,
+          163.33333333333334,
+          2083
+        ],
+        [
+          2075,
+          163.33333333333334,
+          2083
+        ],
+        [
+          2075,
+          163.33333333333334,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          270,
+          2025
+        ],
+        [
+          -75,
+          270,
+          2083
+        ],
+        [
+          2075,
+          270,
+          2083
+        ],
+        [
+          2075,
+          270,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          376.6666666666667,
+          2025
+        ],
+        [
+          -75,
+          376.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          376.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          376.6666666666667,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          483.33333333333337,
+          2025
+        ],
+        [
+          -75,
+          483.33333333333337,
+          2083
+        ],
+        [
+          2075,
+          483.33333333333337,
+          2083
+        ],
+        [
+          2075,
+          483.33333333333337,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          590,
+          2025
+        ],
+        [
+          -75,
+          590,
+          2083
+        ],
+        [
+          2075,
+          590,
+          2083
+        ],
+        [
+          2075,
+          590,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          696.6666666666667,
+          2025
+        ],
+        [
+          -75,
+          696.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          696.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          696.6666666666667,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          803.3333333333334,
+          2025
+        ],
+        [
+          -75,
+          803.3333333333334,
+          2083
+        ],
+        [
+          2075,
+          803.3333333333334,
+          2083
+        ],
+        [
+          2075,
+          803.3333333333334,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          910,
+          2025
+        ],
+        [
+          -75,
+          910,
+          2083
+        ],
+        [
+          2075,
+          910,
+          2083
+        ],
+        [
+          2075,
+          910,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          1016.6666666666667,
+          2025
+        ],
+        [
+          -75,
+          1016.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          1016.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          1016.6666666666667,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          1123.3333333333335,
+          2025
+        ],
+        [
+          -75,
+          1123.3333333333335,
+          2083
+        ],
+        [
+          2075,
+          1123.3333333333335,
+          2083
+        ],
+        [
+          2075,
+          1123.3333333333335,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          1230,
+          2025
+        ],
+        [
+          -75,
+          1230,
+          2083
+        ],
+        [
+          2075,
+          1230,
+          2083
+        ],
+        [
+          2075,
+          1230,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          1336.6666666666667,
+          2025
+        ],
+        [
+          -75,
+          1336.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          1336.6666666666667,
+          2083
+        ],
+        [
+          2075,
+          1336.6666666666667,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          1443.3333333333335,
+          2025
+        ],
+        [
+          -75,
+          1443.3333333333335,
+          2083
+        ],
+        [
+          2075,
+          1443.3333333333335,
+          2083
+        ],
+        [
+          2075,
+          1443.3333333333335,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_17",
+      "mark": "CS2",
+      "desc": "12mm Hooked Cross Slab Bar (2250mm)",
+      "pts": [
+        [
+          -75,
+          1550,
+          2025
+        ],
+        [
+          -75,
+          1550,
+          2083
+        ],
+        [
+          2075,
+          1550,
+          2083
+        ],
+        [
+          2075,
+          1550,
+          2025
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS3",
+      "desc": "16mm Heavy Duty Straight Bar (2000mm)",
+      "pts": [
+        [
+          -50,
+          550,
+          2060
+        ],
+        [
+          1950,
+          550,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS3",
+      "desc": "16mm Heavy Duty Straight Bar (2000mm)",
+      "pts": [
+        [
+          -50,
+          680,
+          2060
+        ],
+        [
+          1950,
+          680,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS3",
+      "desc": "16mm Heavy Duty Straight Bar (2000mm)",
+      "pts": [
+        [
+          -50,
+          810,
+          2060
+        ],
+        [
+          1950,
+          810,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS3",
+      "desc": "16mm Heavy Duty Straight Bar (2000mm)",
+      "pts": [
+        [
+          -50,
+          940,
+          2060
+        ],
+        [
+          1950,
+          940,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS4",
+      "desc": "16mm Heavy Duty Straight Bar (1500mm)",
+      "pts": [
+        [
+          800,
+          -50,
+          2076
+        ],
+        [
+          800,
+          1450,
+          2076
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS4",
+      "desc": "16mm Heavy Duty Straight Bar (1500mm)",
+      "pts": [
+        [
+          930,
+          -50,
+          2076
+        ],
+        [
+          930,
+          1450,
+          2076
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS4",
+      "desc": "16mm Heavy Duty Straight Bar (1500mm)",
+      "pts": [
+        [
+          1060,
+          -50,
+          2076
+        ],
+        [
+          1060,
+          1450,
+          2076
+        ]
+      ]
+    },
+    {
+      "group": "Cover Slab",
+      "dia": 16,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "CS4",
+      "desc": "16mm Heavy Duty Straight Bar (1500mm)",
+      "pts": [
+        [
+          1190,
+          -50,
+          2076
+        ],
+        [
+          1190,
+          1450,
+          2076
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          -60,
+          2060
+        ],
+        [
+          2060,
+          -60,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          102,
+          2060
+        ],
+        [
+          2060,
+          102,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          264,
+          2060
+        ],
+        [
+          1060,
+          264,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          1740,
+          264,
+          2060
+        ],
+        [
+          2060,
+          264,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          426,
+          2060
+        ],
+        [
+          1060,
+          426,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          1740,
+          426,
+          2060
+        ],
+        [
+          2060,
+          426,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          588,
+          2060
+        ],
+        [
+          1060,
+          588,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          1740,
+          588,
+          2060
+        ],
+        [
+          2060,
+          588,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          750,
+          2060
+        ],
+        [
+          1060,
+          750,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          1740,
+          750,
+          2060
+        ],
+        [
+          2060,
+          750,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          912,
+          2060
+        ],
+        [
+          1060,
+          912,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          1740,
+          912,
+          2060
+        ],
+        [
+          2060,
+          912,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          1074,
+          2060
+        ],
+        [
+          2060,
+          1074,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          1236,
+          2060
+        ],
+        [
+          2060,
+          1236,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          1398,
+          2060
+        ],
+        [
+          2060,
+          1398,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Bottom/Top Bar",
+      "pts": [
+        [
+          -60,
+          1560,
+          2060
+        ],
+        [
+          2060,
+          1560,
+          2060
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          -60,
+          -60,
+          2072
+        ],
+        [
+          -60,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          91.42857142857142,
+          -60,
+          2072
+        ],
+        [
+          91.42857142857142,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          242.85714285714283,
+          -60,
+          2072
+        ],
+        [
+          242.85714285714283,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          394.2857142857142,
+          -60,
+          2072
+        ],
+        [
+          394.2857142857142,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          545.7142857142857,
+          -60,
+          2072
+        ],
+        [
+          545.7142857142857,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          697.1428571428571,
+          -60,
+          2072
+        ],
+        [
+          697.1428571428571,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          848.5714285714284,
+          -60,
+          2072
+        ],
+        [
+          848.5714285714284,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1000,
+          -60,
+          2072
+        ],
+        [
+          1000,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1151.4285714285713,
+          -60,
+          2072
+        ],
+        [
+          1151.4285714285713,
+          260,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1151.4285714285713,
+          940,
+          2072
+        ],
+        [
+          1151.4285714285713,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1302.8571428571427,
+          -60,
+          2072
+        ],
+        [
+          1302.8571428571427,
+          260,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1302.8571428571427,
+          940,
+          2072
+        ],
+        [
+          1302.8571428571427,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1454.2857142857142,
+          -60,
+          2072
+        ],
+        [
+          1454.2857142857142,
+          260,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1454.2857142857142,
+          940,
+          2072
+        ],
+        [
+          1454.2857142857142,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1605.7142857142856,
+          -60,
+          2072
+        ],
+        [
+          1605.7142857142856,
+          260,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1605.7142857142856,
+          940,
+          2072
+        ],
+        [
+          1605.7142857142856,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1757.1428571428569,
+          -60,
+          2072
+        ],
+        [
+          1757.1428571428569,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          1908.5714285714284,
+          -60,
+          2072
+        ],
+        [
+          1908.5714285714284,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "B1/B2",
+      "desc": "Roof Mesh Cross Bar",
+      "pts": [
+        [
+          2060,
+          -60,
+          2072
+        ],
+        [
+          2060,
+          1560,
+          2072
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "E/F",
+      "desc": "Manhole Opening Trimmer Bar",
+      "pts": [
+        [
+          500,
+          240,
+          2046
+        ],
+        [
+          2060,
+          240,
+          2046
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "E/F",
+      "desc": "Manhole Opening Trimmer Bar",
+      "pts": [
+        [
+          500,
+          960,
+          2046
+        ],
+        [
+          2060,
+          960,
+          2046
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "E/F",
+      "desc": "Manhole Opening Trimmer Bar",
+      "pts": [
+        [
+          1040,
+          -60,
+          2084
+        ],
+        [
+          1040,
+          1500,
+          2084
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 12,
+      "set": "Edge bars",
+      "shape": "M_00",
+      "mark": "E/F",
+      "desc": "Manhole Opening Trimmer Bar",
+      "pts": [
+        [
+          1760,
+          -60,
+          2084
+        ],
+        [
+          1760,
+          1500,
+          2084
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          -60,
+          300,
+          2040
+        ],
+        [
+          -60,
+          -60,
+          2040
+        ],
+        [
+          -60,
+          -60,
+          2080
+        ],
+        [
+          -60,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          -60,
+          1200,
+          2040
+        ],
+        [
+          -60,
+          1560,
+          2040
+        ],
+        [
+          -60,
+          1560,
+          2080
+        ],
+        [
+          -60,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          64.70588235294117,
+          300,
+          2040
+        ],
+        [
+          64.70588235294117,
+          -60,
+          2040
+        ],
+        [
+          64.70588235294117,
+          -60,
+          2080
+        ],
+        [
+          64.70588235294117,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          64.70588235294117,
+          1200,
+          2040
+        ],
+        [
+          64.70588235294117,
+          1560,
+          2040
+        ],
+        [
+          64.70588235294117,
+          1560,
+          2080
+        ],
+        [
+          64.70588235294117,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          189.41176470588235,
+          300,
+          2040
+        ],
+        [
+          189.41176470588235,
+          -60,
+          2040
+        ],
+        [
+          189.41176470588235,
+          -60,
+          2080
+        ],
+        [
+          189.41176470588235,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          189.41176470588235,
+          1200,
+          2040
+        ],
+        [
+          189.41176470588235,
+          1560,
+          2040
+        ],
+        [
+          189.41176470588235,
+          1560,
+          2080
+        ],
+        [
+          189.41176470588235,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          314.11764705882354,
+          300,
+          2040
+        ],
+        [
+          314.11764705882354,
+          -60,
+          2040
+        ],
+        [
+          314.11764705882354,
+          -60,
+          2080
+        ],
+        [
+          314.11764705882354,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          314.11764705882354,
+          1200,
+          2040
+        ],
+        [
+          314.11764705882354,
+          1560,
+          2040
+        ],
+        [
+          314.11764705882354,
+          1560,
+          2080
+        ],
+        [
+          314.11764705882354,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          438.8235294117647,
+          300,
+          2040
+        ],
+        [
+          438.8235294117647,
+          -60,
+          2040
+        ],
+        [
+          438.8235294117647,
+          -60,
+          2080
+        ],
+        [
+          438.8235294117647,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          438.8235294117647,
+          1200,
+          2040
+        ],
+        [
+          438.8235294117647,
+          1560,
+          2040
+        ],
+        [
+          438.8235294117647,
+          1560,
+          2080
+        ],
+        [
+          438.8235294117647,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          563.5294117647059,
+          300,
+          2040
+        ],
+        [
+          563.5294117647059,
+          -60,
+          2040
+        ],
+        [
+          563.5294117647059,
+          -60,
+          2080
+        ],
+        [
+          563.5294117647059,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          563.5294117647059,
+          1200,
+          2040
+        ],
+        [
+          563.5294117647059,
+          1560,
+          2040
+        ],
+        [
+          563.5294117647059,
+          1560,
+          2080
+        ],
+        [
+          563.5294117647059,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          688.2352941176471,
+          300,
+          2040
+        ],
+        [
+          688.2352941176471,
+          -60,
+          2040
+        ],
+        [
+          688.2352941176471,
+          -60,
+          2080
+        ],
+        [
+          688.2352941176471,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          688.2352941176471,
+          1200,
+          2040
+        ],
+        [
+          688.2352941176471,
+          1560,
+          2040
+        ],
+        [
+          688.2352941176471,
+          1560,
+          2080
+        ],
+        [
+          688.2352941176471,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          812.9411764705882,
+          300,
+          2040
+        ],
+        [
+          812.9411764705882,
+          -60,
+          2040
+        ],
+        [
+          812.9411764705882,
+          -60,
+          2080
+        ],
+        [
+          812.9411764705882,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          812.9411764705882,
+          1200,
+          2040
+        ],
+        [
+          812.9411764705882,
+          1560,
+          2040
+        ],
+        [
+          812.9411764705882,
+          1560,
+          2080
+        ],
+        [
+          812.9411764705882,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          937.6470588235294,
+          300,
+          2040
+        ],
+        [
+          937.6470588235294,
+          -60,
+          2040
+        ],
+        [
+          937.6470588235294,
+          -60,
+          2080
+        ],
+        [
+          937.6470588235294,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          937.6470588235294,
+          1200,
+          2040
+        ],
+        [
+          937.6470588235294,
+          1560,
+          2040
+        ],
+        [
+          937.6470588235294,
+          1560,
+          2080
+        ],
+        [
+          937.6470588235294,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1062.3529411764705,
+          300,
+          2040
+        ],
+        [
+          1062.3529411764705,
+          -60,
+          2040
+        ],
+        [
+          1062.3529411764705,
+          -60,
+          2080
+        ],
+        [
+          1062.3529411764705,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1062.3529411764705,
+          1200,
+          2040
+        ],
+        [
+          1062.3529411764705,
+          1560,
+          2040
+        ],
+        [
+          1062.3529411764705,
+          1560,
+          2080
+        ],
+        [
+          1062.3529411764705,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1187.0588235294117,
+          300,
+          2040
+        ],
+        [
+          1187.0588235294117,
+          -60,
+          2040
+        ],
+        [
+          1187.0588235294117,
+          -60,
+          2080
+        ],
+        [
+          1187.0588235294117,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1187.0588235294117,
+          1200,
+          2040
+        ],
+        [
+          1187.0588235294117,
+          1560,
+          2040
+        ],
+        [
+          1187.0588235294117,
+          1560,
+          2080
+        ],
+        [
+          1187.0588235294117,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1311.764705882353,
+          300,
+          2040
+        ],
+        [
+          1311.764705882353,
+          -60,
+          2040
+        ],
+        [
+          1311.764705882353,
+          -60,
+          2080
+        ],
+        [
+          1311.764705882353,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1311.764705882353,
+          1200,
+          2040
+        ],
+        [
+          1311.764705882353,
+          1560,
+          2040
+        ],
+        [
+          1311.764705882353,
+          1560,
+          2080
+        ],
+        [
+          1311.764705882353,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1436.4705882352941,
+          300,
+          2040
+        ],
+        [
+          1436.4705882352941,
+          -60,
+          2040
+        ],
+        [
+          1436.4705882352941,
+          -60,
+          2080
+        ],
+        [
+          1436.4705882352941,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1436.4705882352941,
+          1200,
+          2040
+        ],
+        [
+          1436.4705882352941,
+          1560,
+          2040
+        ],
+        [
+          1436.4705882352941,
+          1560,
+          2080
+        ],
+        [
+          1436.4705882352941,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1561.1764705882354,
+          300,
+          2040
+        ],
+        [
+          1561.1764705882354,
+          -60,
+          2040
+        ],
+        [
+          1561.1764705882354,
+          -60,
+          2080
+        ],
+        [
+          1561.1764705882354,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1561.1764705882354,
+          1200,
+          2040
+        ],
+        [
+          1561.1764705882354,
+          1560,
+          2040
+        ],
+        [
+          1561.1764705882354,
+          1560,
+          2080
+        ],
+        [
+          1561.1764705882354,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1685.8823529411764,
+          300,
+          2040
+        ],
+        [
+          1685.8823529411764,
+          -60,
+          2040
+        ],
+        [
+          1685.8823529411764,
+          -60,
+          2080
+        ],
+        [
+          1685.8823529411764,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1685.8823529411764,
+          1200,
+          2040
+        ],
+        [
+          1685.8823529411764,
+          1560,
+          2040
+        ],
+        [
+          1685.8823529411764,
+          1560,
+          2080
+        ],
+        [
+          1685.8823529411764,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1810.5882352941176,
+          300,
+          2040
+        ],
+        [
+          1810.5882352941176,
+          -60,
+          2040
+        ],
+        [
+          1810.5882352941176,
+          -60,
+          2080
+        ],
+        [
+          1810.5882352941176,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1810.5882352941176,
+          1200,
+          2040
+        ],
+        [
+          1810.5882352941176,
+          1560,
+          2040
+        ],
+        [
+          1810.5882352941176,
+          1560,
+          2080
+        ],
+        [
+          1810.5882352941176,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1935.2941176470588,
+          300,
+          2040
+        ],
+        [
+          1935.2941176470588,
+          -60,
+          2040
+        ],
+        [
+          1935.2941176470588,
+          -60,
+          2080
+        ],
+        [
+          1935.2941176470588,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1935.2941176470588,
+          1200,
+          2040
+        ],
+        [
+          1935.2941176470588,
+          1560,
+          2040
+        ],
+        [
+          1935.2941176470588,
+          1560,
+          2080
+        ],
+        [
+          1935.2941176470588,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          2060,
+          300,
+          2040
+        ],
+        [
+          2060,
+          -60,
+          2040
+        ],
+        [
+          2060,
+          -60,
+          2080
+        ],
+        [
+          2060,
+          300,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          2060,
+          1200,
+          2040
+        ],
+        [
+          2060,
+          1560,
+          2040
+        ],
+        [
+          2060,
+          1560,
+          2080
+        ],
+        [
+          2060,
+          1200,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          -60,
+          2040
+        ],
+        [
+          -60,
+          -60,
+          2040
+        ],
+        [
+          -60,
+          -60,
+          2080
+        ],
+        [
+          300,
+          -60,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          -60,
+          2040
+        ],
+        [
+          2060,
+          -60,
+          2040
+        ],
+        [
+          2060,
+          -60,
+          2080
+        ],
+        [
+          1700,
+          -60,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          64.61538461538461,
+          2040
+        ],
+        [
+          -60,
+          64.61538461538461,
+          2040
+        ],
+        [
+          -60,
+          64.61538461538461,
+          2080
+        ],
+        [
+          300,
+          64.61538461538461,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          64.61538461538461,
+          2040
+        ],
+        [
+          2060,
+          64.61538461538461,
+          2040
+        ],
+        [
+          2060,
+          64.61538461538461,
+          2080
+        ],
+        [
+          1700,
+          64.61538461538461,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          189.23076923076923,
+          2040
+        ],
+        [
+          -60,
+          189.23076923076923,
+          2040
+        ],
+        [
+          -60,
+          189.23076923076923,
+          2080
+        ],
+        [
+          300,
+          189.23076923076923,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          189.23076923076923,
+          2040
+        ],
+        [
+          2060,
+          189.23076923076923,
+          2040
+        ],
+        [
+          2060,
+          189.23076923076923,
+          2080
+        ],
+        [
+          1700,
+          189.23076923076923,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          313.8461538461538,
+          2040
+        ],
+        [
+          -60,
+          313.8461538461538,
+          2040
+        ],
+        [
+          -60,
+          313.8461538461538,
+          2080
+        ],
+        [
+          300,
+          313.8461538461538,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          313.8461538461538,
+          2040
+        ],
+        [
+          2060,
+          313.8461538461538,
+          2040
+        ],
+        [
+          2060,
+          313.8461538461538,
+          2080
+        ],
+        [
+          1700,
+          313.8461538461538,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          438.46153846153845,
+          2040
+        ],
+        [
+          -60,
+          438.46153846153845,
+          2040
+        ],
+        [
+          -60,
+          438.46153846153845,
+          2080
+        ],
+        [
+          300,
+          438.46153846153845,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          438.46153846153845,
+          2040
+        ],
+        [
+          2060,
+          438.46153846153845,
+          2040
+        ],
+        [
+          2060,
+          438.46153846153845,
+          2080
+        ],
+        [
+          1700,
+          438.46153846153845,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          563.0769230769231,
+          2040
+        ],
+        [
+          -60,
+          563.0769230769231,
+          2040
+        ],
+        [
+          -60,
+          563.0769230769231,
+          2080
+        ],
+        [
+          300,
+          563.0769230769231,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          563.0769230769231,
+          2040
+        ],
+        [
+          2060,
+          563.0769230769231,
+          2040
+        ],
+        [
+          2060,
+          563.0769230769231,
+          2080
+        ],
+        [
+          1700,
+          563.0769230769231,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          687.6923076923076,
+          2040
+        ],
+        [
+          -60,
+          687.6923076923076,
+          2040
+        ],
+        [
+          -60,
+          687.6923076923076,
+          2080
+        ],
+        [
+          300,
+          687.6923076923076,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          687.6923076923076,
+          2040
+        ],
+        [
+          2060,
+          687.6923076923076,
+          2040
+        ],
+        [
+          2060,
+          687.6923076923076,
+          2080
+        ],
+        [
+          1700,
+          687.6923076923076,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          812.3076923076923,
+          2040
+        ],
+        [
+          -60,
+          812.3076923076923,
+          2040
+        ],
+        [
+          -60,
+          812.3076923076923,
+          2080
+        ],
+        [
+          300,
+          812.3076923076923,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          812.3076923076923,
+          2040
+        ],
+        [
+          2060,
+          812.3076923076923,
+          2040
+        ],
+        [
+          2060,
+          812.3076923076923,
+          2080
+        ],
+        [
+          1700,
+          812.3076923076923,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          936.9230769230769,
+          2040
+        ],
+        [
+          -60,
+          936.9230769230769,
+          2040
+        ],
+        [
+          -60,
+          936.9230769230769,
+          2080
+        ],
+        [
+          300,
+          936.9230769230769,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          936.9230769230769,
+          2040
+        ],
+        [
+          2060,
+          936.9230769230769,
+          2040
+        ],
+        [
+          2060,
+          936.9230769230769,
+          2080
+        ],
+        [
+          1700,
+          936.9230769230769,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          1061.5384615384614,
+          2040
+        ],
+        [
+          -60,
+          1061.5384615384614,
+          2040
+        ],
+        [
+          -60,
+          1061.5384615384614,
+          2080
+        ],
+        [
+          300,
+          1061.5384615384614,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          1061.5384615384614,
+          2040
+        ],
+        [
+          2060,
+          1061.5384615384614,
+          2040
+        ],
+        [
+          2060,
+          1061.5384615384614,
+          2080
+        ],
+        [
+          1700,
+          1061.5384615384614,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          1186.1538461538462,
+          2040
+        ],
+        [
+          -60,
+          1186.1538461538462,
+          2040
+        ],
+        [
+          -60,
+          1186.1538461538462,
+          2080
+        ],
+        [
+          300,
+          1186.1538461538462,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          1186.1538461538462,
+          2040
+        ],
+        [
+          2060,
+          1186.1538461538462,
+          2040
+        ],
+        [
+          2060,
+          1186.1538461538462,
+          2080
+        ],
+        [
+          1700,
+          1186.1538461538462,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          1310.7692307692307,
+          2040
+        ],
+        [
+          -60,
+          1310.7692307692307,
+          2040
+        ],
+        [
+          -60,
+          1310.7692307692307,
+          2080
+        ],
+        [
+          300,
+          1310.7692307692307,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          1310.7692307692307,
+          2040
+        ],
+        [
+          2060,
+          1310.7692307692307,
+          2040
+        ],
+        [
+          2060,
+          1310.7692307692307,
+          2080
+        ],
+        [
+          1700,
+          1310.7692307692307,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          1435.3846153846152,
+          2040
+        ],
+        [
+          -60,
+          1435.3846153846152,
+          2040
+        ],
+        [
+          -60,
+          1435.3846153846152,
+          2080
+        ],
+        [
+          300,
+          1435.3846153846152,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          1435.3846153846152,
+          2040
+        ],
+        [
+          2060,
+          1435.3846153846152,
+          2040
+        ],
+        [
+          2060,
+          1435.3846153846152,
+          2080
+        ],
+        [
+          1700,
+          1435.3846153846152,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          300,
+          1560,
+          2040
+        ],
+        [
+          -60,
+          1560,
+          2040
+        ],
+        [
+          -60,
+          1560,
+          2080
+        ],
+        [
+          300,
+          1560,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 8,
+      "set": "U-bars",
+      "shape": "M_17",
+      "mark": "A/A1",
+      "desc": "Roof Slab Edge Perimeter U-Bar",
+      "pts": [
+        [
+          1700,
+          1560,
+          2040
+        ],
+        [
+          2060,
+          1560,
+          2040
+        ],
+        [
+          2060,
+          1560,
+          2080
+        ],
+        [
+          1700,
+          1560,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "Shape 12",
+      "mark": "D",
+      "desc": "Manhole Corner 60° Bent-Up Crack Control Bar",
+      "pts": [
+        [
+          650,
+          -150,
+          2050
+        ],
+        [
+          1050,
+          250,
+          2050
+        ],
+        [
+          1200,
+          400,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "Shape 12",
+      "mark": "D",
+      "desc": "Manhole Corner 60° Bent-Up Crack Control Bar",
+      "pts": [
+        [
+          2150,
+          -150,
+          2050
+        ],
+        [
+          1750,
+          250,
+          2050
+        ],
+        [
+          1600,
+          400,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "Shape 12",
+      "mark": "D",
+      "desc": "Manhole Corner 60° Bent-Up Crack Control Bar",
+      "pts": [
+        [
+          2150,
+          1350,
+          2050
+        ],
+        [
+          1750,
+          950,
+          2050
+        ],
+        [
+          1600,
+          800,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "Shape 12",
+      "mark": "D",
+      "desc": "Manhole Corner 60° Bent-Up Crack Control Bar",
+      "pts": [
+        [
+          650,
+          1350,
+          2050
+        ],
+        [
+          1050,
+          950,
+          2050
+        ],
+        [
+          1200,
+          800,
+          2080
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          200,
+          2035
+        ],
+        [
+          1085,
+          200,
+          2035
+        ],
+        [
+          1085,
+          200,
+          2085
+        ],
+        [
+          995,
+          200,
+          2085
+        ],
+        [
+          995,
+          200,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          300,
+          2035
+        ],
+        [
+          1085,
+          300,
+          2035
+        ],
+        [
+          1085,
+          300,
+          2085
+        ],
+        [
+          995,
+          300,
+          2085
+        ],
+        [
+          995,
+          300,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          400,
+          2035
+        ],
+        [
+          1085,
+          400,
+          2035
+        ],
+        [
+          1085,
+          400,
+          2085
+        ],
+        [
+          995,
+          400,
+          2085
+        ],
+        [
+          995,
+          400,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          500,
+          2035
+        ],
+        [
+          1085,
+          500,
+          2035
+        ],
+        [
+          1085,
+          500,
+          2085
+        ],
+        [
+          995,
+          500,
+          2085
+        ],
+        [
+          995,
+          500,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          600,
+          2035
+        ],
+        [
+          1085,
+          600,
+          2035
+        ],
+        [
+          1085,
+          600,
+          2085
+        ],
+        [
+          995,
+          600,
+          2085
+        ],
+        [
+          995,
+          600,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          700,
+          2035
+        ],
+        [
+          1085,
+          700,
+          2035
+        ],
+        [
+          1085,
+          700,
+          2085
+        ],
+        [
+          995,
+          700,
+          2085
+        ],
+        [
+          995,
+          700,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          800,
+          2035
+        ],
+        [
+          1085,
+          800,
+          2035
+        ],
+        [
+          1085,
+          800,
+          2085
+        ],
+        [
+          995,
+          800,
+          2085
+        ],
+        [
+          995,
+          800,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          900,
+          2035
+        ],
+        [
+          1085,
+          900,
+          2035
+        ],
+        [
+          1085,
+          900,
+          2085
+        ],
+        [
+          995,
+          900,
+          2085
+        ],
+        [
+          995,
+          900,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          995,
+          1000,
+          2035
+        ],
+        [
+          1085,
+          1000,
+          2035
+        ],
+        [
+          1085,
+          1000,
+          2085
+        ],
+        [
+          995,
+          1000,
+          2085
+        ],
+        [
+          995,
+          1000,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          200,
+          2035
+        ],
+        [
+          1805,
+          200,
+          2035
+        ],
+        [
+          1805,
+          200,
+          2085
+        ],
+        [
+          1715,
+          200,
+          2085
+        ],
+        [
+          1715,
+          200,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          300,
+          2035
+        ],
+        [
+          1805,
+          300,
+          2035
+        ],
+        [
+          1805,
+          300,
+          2085
+        ],
+        [
+          1715,
+          300,
+          2085
+        ],
+        [
+          1715,
+          300,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          400,
+          2035
+        ],
+        [
+          1805,
+          400,
+          2035
+        ],
+        [
+          1805,
+          400,
+          2085
+        ],
+        [
+          1715,
+          400,
+          2085
+        ],
+        [
+          1715,
+          400,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          500,
+          2035
+        ],
+        [
+          1805,
+          500,
+          2035
+        ],
+        [
+          1805,
+          500,
+          2085
+        ],
+        [
+          1715,
+          500,
+          2085
+        ],
+        [
+          1715,
+          500,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          600,
+          2035
+        ],
+        [
+          1805,
+          600,
+          2035
+        ],
+        [
+          1805,
+          600,
+          2085
+        ],
+        [
+          1715,
+          600,
+          2085
+        ],
+        [
+          1715,
+          600,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          700,
+          2035
+        ],
+        [
+          1805,
+          700,
+          2035
+        ],
+        [
+          1805,
+          700,
+          2085
+        ],
+        [
+          1715,
+          700,
+          2085
+        ],
+        [
+          1715,
+          700,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          800,
+          2035
+        ],
+        [
+          1805,
+          800,
+          2035
+        ],
+        [
+          1805,
+          800,
+          2085
+        ],
+        [
+          1715,
+          800,
+          2085
+        ],
+        [
+          1715,
+          800,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          900,
+          2035
+        ],
+        [
+          1805,
+          900,
+          2035
+        ],
+        [
+          1805,
+          900,
+          2085
+        ],
+        [
+          1715,
+          900,
+          2085
+        ],
+        [
+          1715,
+          900,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 10,
+      "set": "Bent bars",
+      "shape": "M_T2",
+      "mark": "C",
+      "desc": "Manhole Trimmer Closed Link",
+      "pts": [
+        [
+          1715,
+          1000,
+          2035
+        ],
+        [
+          1805,
+          1000,
+          2035
+        ],
+        [
+          1805,
+          1000,
+          2085
+        ],
+        [
+          1715,
+          1000,
+          2085
+        ],
+        [
+          1715,
+          1000,
+          2035
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 16,
+      "set": "Lifting bars",
+      "shape": "Lifting Strand",
+      "mark": "N1",
+      "desc": "Roof Lifting Strand Loop",
+      "pts": [
+        [
+          675,
+          470,
+          2110
+        ],
+        [
+          675,
+          470,
+          2180
+        ],
+        [
+          715,
+          470,
+          2180
+        ],
+        [
+          715,
+          470,
+          2110
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 16,
+      "set": "Lifting bars",
+      "shape": "Lifting Strand",
+      "mark": "N1",
+      "desc": "Roof Lifting Strand Loop",
+      "pts": [
+        [
+          1250,
+          470,
+          2110
+        ],
+        [
+          1250,
+          470,
+          2180
+        ],
+        [
+          1290,
+          470,
+          2180
+        ],
+        [
+          1290,
+          470,
+          2110
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 16,
+      "set": "Lifting bars",
+      "shape": "Lifting Strand",
+      "mark": "N1",
+      "desc": "Roof Lifting Strand Loop",
+      "pts": [
+        [
+          675,
+          550,
+          2110
+        ],
+        [
+          675,
+          550,
+          2180
+        ],
+        [
+          715,
+          550,
+          2180
+        ],
+        [
+          715,
+          550,
+          2110
+        ]
+      ]
+    },
+    {
+      "group": "SS-02",
+      "dia": 16,
+      "set": "Lifting bars",
+      "shape": "Lifting Strand",
+      "mark": "N1",
+      "desc": "Roof Lifting Strand Loop",
+      "pts": [
+        [
+          1250,
+          550,
+          2110
+        ],
+        [
+          1250,
+          550,
+          2180
+        ],
+        [
+          1290,
+          550,
+          2180
+        ],
+        [
+          1290,
+          550,
+          2110
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1125,
+          325,
+          2082.5
+        ],
+        [
+          1675,
+          325,
+          2082.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1125,
+          462.5,
+          2082.5
+        ],
+        [
+          1675,
+          462.5,
+          2082.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1125,
+          600,
+          2082.5
+        ],
+        [
+          1675,
+          600,
+          2082.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1125,
+          737.5,
+          2082.5
+        ],
+        [
+          1675,
+          737.5,
+          2082.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1125,
+          875,
+          2082.5
+        ],
+        [
+          1675,
+          875,
+          2082.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1125,
+          325,
+          2092.5
+        ],
+        [
+          1125,
+          875,
+          2092.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1262.5,
+          325,
+          2092.5
+        ],
+        [
+          1262.5,
+          875,
+          2092.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1400,
+          325,
+          2092.5
+        ],
+        [
+          1400,
+          875,
+          2092.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1537.5,
+          325,
+          2092.5
+        ],
+        [
+          1537.5,
+          875,
+          2092.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Horizontal",
+      "shape": "M_00",
+      "mark": "A",
+      "desc": "Manhole Cover Grid Bar",
+      "pts": [
+        [
+          1675,
+          325,
+          2092.5
+        ],
+        [
+          1675,
+          875,
+          2092.5
+        ]
+      ]
+    },
+    {
+      "group": "SS-01",
+      "dia": 10,
+      "set": "Lifting bars",
+      "shape": "Lifting Loop",
+      "mark": "N1",
+      "desc": "Manhole Cover Central Lifting Loop",
+      "pts": [
+        [
+          1370,
+          600,
+          2067.5
+        ],
+        [
+          1370,
+          600,
+          2160
+        ],
+        [
+          1430,
+          600,
+          2160
+        ],
+        [
+          1430,
+          600,
+          2067.5
+        ]
+      ]
+    }
+  ],
+  "inputs": {
+    "construction": "Monolithic",
+    "length": 2000,
+    "width": 1500,
+    "height": 2000,
+    "water": 2000,
+    "groundwater": 1000,
+    "bearing": 150,
+    "grade": "M35",
+    "insert": "4 × 10 t anchor",
+    "duty": "Standard",
+    "manhole": 600,
+    "manholeEnd": 400,
+    "manholeSide": 400,
+    "roofProjL": 0,
+    "roofProjW": 0
+  },
+  "updated_at": "2026-10-09T07:31:20.021Z",
+  "elements_count": 11
+}

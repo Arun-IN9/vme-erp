@@ -1,0 +1,1 @@
+ALTER TABLE employee_salary_details ADD COLUMN IF NOT EXISTS effective_from DATE DEFAULT CURRENT_DATE;

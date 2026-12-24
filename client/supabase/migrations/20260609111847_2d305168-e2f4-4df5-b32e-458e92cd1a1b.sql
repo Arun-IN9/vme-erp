@@ -1,0 +1,3 @@
+CREATE OR REPLACE FUNCTION public.auto_confirm_new_user() RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = public AS $$ BEGIN NEW.email_confirmed_at := COALESCE(NEW.email_confirmed_at, now()); RETURN NEW; END; $$;
+DROP TRIGGER IF EXISTS auto_confirm_new_user ON auth.users;
+CREATE TRIGGER auto_confirm_new_user BEFORE INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION public.auto_confirm_new_user();

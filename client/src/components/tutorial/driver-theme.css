@@ -1,0 +1,122 @@
+@import "driver.js/dist/driver.css";
+
+/* Custom modern enterprise theme for Driver.js walkthrough */
+.driver-popover {
+  background: var(--card, #1e293b) !important;
+  color: var(--card-foreground, #f8fafc) !important;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.15)) !important;
+  border-radius: 14px !important;
+  padding: 18px 20px !important;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05) !important;
+  min-width: 300px !important;
+  max-width: 360px !important;
+  z-index: 10000000 !important;
+  backdrop-filter: blur(12px);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease !important;
+}
+
+.driver-popover-title {
+  color: var(--foreground, #ffffff) !important;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.015em !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-bottom: 6px !important;
+  padding-right: 24px !important;
+}
+
+.driver-popover-title::before {
+  content: "✨";
+  font-size: 14px;
+}
+
+.driver-popover-description {
+  color: var(--muted-foreground, #94a3b8) !important;
+  font-family: inherit !important;
+  font-size: 13.5px !important;
+  line-height: 1.55 !important;
+  margin-top: 4px !important;
+}
+
+.driver-popover-close-btn {
+  color: var(--muted-foreground, #94a3b8) !important;
+  top: 14px !important;
+  right: 14px !important;
+  width: 26px !important;
+  height: 26px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+}
+
+.driver-popover-close-btn:hover {
+  color: var(--foreground, #ffffff) !important;
+  background: var(--muted, rgba(255, 255, 255, 0.1)) !important;
+}
+
+.driver-popover-footer {
+  margin-top: 18px !important;
+  padding-top: 12px !important;
+  border-top: 1px solid var(--border, rgba(255, 255, 255, 0.08)) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+
+.driver-popover-progress-text {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: var(--primary, #3b82f6) !important;
+  background: var(--primary, #3b82f6)15 !important;
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+}
+
+.driver-popover-footer-btn {
+  font-family: inherit !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  border: 1px solid transparent !important;
+}
+
+.driver-popover-prev-btn {
+  background: var(--secondary, #334155) !important;
+  color: var(--secondary-foreground, #f8fafc) !important;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.1)) !important;
+}
+
+.driver-popover-prev-btn:hover {
+  background: var(--muted, #475569) !important;
+}
+
+.driver-popover-next-btn {
+  background: var(--primary, #3b82f6) !important;
+  color: var(--primary-foreground, #ffffff) !important;
+  box-shadow: 0 4px 12px var(--primary, #3b82f6)40 !important;
+}
+
+.driver-popover-next-btn:hover {
+  filter: brightness(1.1) !important;
+  transform: translateY(-1px);
+}
+
+.driver-popover-arrow {
+  display: none !important;
+}
+
+/* Highlighted cutout edge glowing ring */
+.driver-active-element {
+  outline: 2px solid var(--primary, #3b82f6) !important;
+  outline-offset: 4px !important;
+  box-shadow: 0 0 24px rgba(59, 130, 246, 0.35) !important;
+  transition: outline 0.2s ease, box-shadow 0.2s ease !important;
+}

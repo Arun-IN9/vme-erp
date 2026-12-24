@@ -1,0 +1,26 @@
+-- Update delivery_challans table to support full VME Delivery Note format
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS order_no TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS order_date DATE;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_name TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_address TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_contact_person TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_contact_no TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_email TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_gstin TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS bill_to_pan TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_name TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_address TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_contact_person TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_contact_no TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_email TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_gstin TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS place_of_supply_pan TEXT;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS sub_total NUMERIC DEFAULT 0;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS sgst_rate NUMERIC DEFAULT 9;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS sgst_amount NUMERIC DEFAULT 0;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS cgst_rate NUMERIC DEFAULT 9;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS cgst_amount NUMERIC DEFAULT 0;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS igst_rate NUMERIC DEFAULT 0;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS igst_amount NUMERIC DEFAULT 0;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS total_amount NUMERIC DEFAULT 0;
+ALTER TABLE public.delivery_challans ADD COLUMN IF NOT EXISTS total_amount_in_words TEXT;

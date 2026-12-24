@@ -1,0 +1,24 @@
+{
+  "project_code": "PR-2401",
+  "project_name": "CPW-2400 Boundary System",
+  "product_key": "wall",
+  "product_name": "Compound Wall",
+  "boxes": [],
+  "rods": [],
+  "inputs": {
+    "baysConfig": "[]",
+    "length": 3000,
+    "height": 2400,
+    "postHeight": 3400,
+    "spacing": 7000,
+    "gates": 0,
+    "gateWidth": 3600,
+    "wind": "44",
+    "bearing": 100,
+    "foundation": "Precast socket",
+    "finish": "Coping cap",
+    "grade": "M40"
+  },
+  "updated_at": "2026-10-21T15:48:27.124Z",
+  "elements_count": 0
+}

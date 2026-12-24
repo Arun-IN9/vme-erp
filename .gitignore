@@ -1,0 +1,47 @@
+# Secrets and environment files (keep .env.example files)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Database dumps and exports (never commit client data)
+db-exports/
+**/db-exports/
+*.dump
+*.pgdump
+*.backup
+*.sql.gz
+*.sql.zip
+*.sql.bz2
+*.sql.xz
+*.tar.gz
+*_dump.sql
+*-dump.sql
+dump_*.sql
+dump-*.sql
+*_export.sql
+*-export.sql
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+server/dist/
+
+# Uploaded files and local storage written by the server
+server/storage/
+
+# Logs
+logs/
+*.log
+
+# Live schema copy and local reports with real figures (owner: never commit)
+server/db/migrations/0001_public_schema.sql
+docs/local/

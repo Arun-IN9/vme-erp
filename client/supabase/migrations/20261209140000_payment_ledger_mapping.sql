@@ -1,0 +1,2 @@
+-- REMOVED: superseded by 20261209120000_link_bank_master_to_chart_of_accounts.sql.
+-- This file is intentionally empty and can be deleted.
